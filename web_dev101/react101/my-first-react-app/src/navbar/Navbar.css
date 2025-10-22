@@ -1,0 +1,20 @@
+.Navbar {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: left;
+    font-weight: bold;
+}
+
+.Navbar a {
+    color: bisque;
+    font-size: 1.5em;
+    /* padding: 0.5%; */
+    text-decoration: none;
+    margin: 0 1%;
+    
+}
+
+.Navbar a:hover {
+    color: rgb(214, 129, 24);
+}

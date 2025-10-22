@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="rockPaperScissors.js"></script>
+  </head>
+  <body>
+
+    <h1 style="display: flex; justify-content: center">Rock Paper Scissors</h1>
+    <hr />
+
+    <div>
+
+      <p>
+        Play against the computer Click any of the rock 🤛🏻 Paper✋🏻 Scissors✌🏻
+        and See if you Win !!
+      </p>
+
+      <div class="option-box">
+        <button class="emoji-options" onclick="playGame('Rock')"> 🤛🏻</button>
+        <button class="emoji-options" onclick="playGame('Paper')" >✋🏻</button>
+        <button class="emoji-options" onclick="playGame('Scissors')">✌🏻</button>
+      </div>
+
+      <p id="score-card">Your Score : ...</p>
+      
+      <div id="reset-button-container">
+        <!-- button by default is inline-block element!
+        However, for inline-block elements, margin-left: auto and margin-right: auto do not result in the same centering effect. This is because inline-level elements are laid out based on the inline formatting context, which does not account for horizontal margin auto adjustments in the same way that block formatting context does.
+
+To center an inline-block element like a button, you can use text-align: center on its parent container if you want to center it within a line, or you can use flexbox or grid layout techniques for more complex layouts. 
+        
+        -->
+        <button id="reset-button" onclick="resetGame()">Reset Game</button>  
+      </div>
+
+    </div>
+    
+  </body>
+</html>

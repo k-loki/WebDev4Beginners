@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reviews</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./main.js"></script>
+  </head>
+  <body>
+    <article class="review-card-container">
+      <h2 class="review-card-title">Our Reviews</h2>
+      <div class="card">
+        <img id="image" src="" alt="profile-img" />
+        <h4 id="name"></h4>
+        <h5 id="profession"></h5>
+        <p id="review"></p>
+        <button class="buttons" id="left-btn" onclick="{getPrevReview()}">
+          ◀️
+        </button>
+        <button class="buttons" id="right-btn" onclick="{getNextReview()}">
+          ▶️
+        </button>
+      </div>
+    </article>
+
+    <script>
+      const reviews = [
+        {
+          img: "./images/dog.jpg",
+          name: "Virat Kohli",
+          profession: "Kaliee Bewarse",
+          review:
+            "Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo earum non quis odit dolores, repellat magni explicabo veritatis illum veniam asperiores. Facere enim architecto quibusdam minima assumenda. Qui, dolorum iste?",
+        },
+
+        {
+          img: "./images/dog.jpg",
+          name: "Rohit Sharma",
+          profession: "MG",
+          review:
+            "Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo earum non quis odit dolores, repellat magni explicabo veritatis illum veniam asperiores. Facere enim architecto quibusdam minima assumenda. Qui, dolorum iste?",
+        },
+
+        {
+          img: "./images/dog.jpg",
+          name: "MS Dhoni",
+          profession: "soemthing else",
+          review:
+            "Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo earum non quis odit dolores, repellat magni explicabo veritatis illum veniam asperiores. Facere enim architecto quibusdam minima assumenda. Qui, dolorum iste?",
+        },
+      ]; // array of review objects
+
+      let curIndex = 0;
+
+      function getNextReview() {
+        if (curIndex > reviews.length - 1) {
+          curIndex = 0;
+        } else {
+          curIndex += 1;
+        }
+        displayReview(curIndex);
+      }
+
+      function getPrevReview() {
+        if (curIndex < 0) {
+          curIndex = reviews.length - 1;
+        } else {
+          curIndex -= 1;
+        }
+        displayReview(curIndex);
+      }
+
+      function displayReview(curIndex) {
+        const img = document.querySelector("img");
+        const name = document.getElementById("name");
+        const profession = document.getElementById("profession");
+        const reviewText = document.getElementById("review");
+
+        const review = reviews[curIndex];
+        img.src = review.img;
+        name.textContent = review.name;
+        profession.textContent = review.profession;
+        reviewText.textContent = review.review;
+      }
+
+      // display the first review once the page loads
+      document.addEventListener("DOMContentLoaded", displayReview(curIndex));
+    </script>
+    
+  </body>
+</html>

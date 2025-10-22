@@ -1,0 +1,59 @@
+body {
+    background-color: rgb(0, 0, 0);
+}
+
+h1, h2 {
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+p {
+    color: rgb(255, 255, 255);
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+/* css can be inline (style attribute usechesi inline lo raastharu) or internal (head section lo rastharu) or external ( this is external) */
+
+
+/*
+Classes :-
+Rememebr class ki style apply cheyyali ante "." vadali  
+class is for group of elements 
+can be repeated or reused
+is less specific than id
+*/
+
+/*
+Ids :- 
+for ids "#" vadali 
+ids are highly specific
+Can not be repeated or reused
+*/
+
+/* An element can have several classes but only one id */
+
+.odd {
+    color: rgb(255, 202, 133);
+    font-size: 1rem;
+    text-align: center;
+    margin-left: auto;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+.even {
+    color: rgb(75, 93, 195);
+    text-align: center;
+    font-size: 1rem;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    height: auto;
+}

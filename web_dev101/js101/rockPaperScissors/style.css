@@ -1,0 +1,74 @@
+body {
+    background-color: black;
+    color: salmon;
+    padding: 0px;
+    margin: 0px;
+    font-size: larger;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+hr {
+    color: rgb(255, 255, 255);
+}
+
+
+p {
+    text-align: center;
+}
+
+
+.option-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+}
+
+.emoji-options {
+    background-color: rgb(0, 0, 0);
+    border-radius: 50%;
+    font-size:2.5rem;
+    padding: 0;
+    border: black solid 3px;
+    padding: 3px;
+}
+
+.emoji-options:hover {
+    background-color: rgb(249, 11, 11);
+    cursor: pointer ;
+    transition: background-color 0.8s linear;
+}
+
+
+#reset-button-container {
+    padding: 5%;
+    display: block;
+}   
+
+#reset-button {
+    background-color: tomato;
+    color: rgb(255, 255, 255);
+    font-size: large;
+    border-radius: 10px;
+    display: block;
+    margin-left: auto;
+/* button by default is in an inline-block ele so 
+inline-block eles. respect top & bottom margins and padding 
+but not horizontal ones (left and righ auto margins doesn't work) 
+so here I set the display of the rest-button to be a block ele!
+*/
+
+}
+
+#reset-button:hover {
+    background-color: rgba(56, 27, 14, 0.452);
+    cursor: pointer;
+    box-shadow: 1px 1px 1px 1px rgba(231, 217, 217, 0.785);
+    transition: all 0.6s ease;
+}
+
+#score-card {
+    display: flex;
+    justify-content: center;
+}
+

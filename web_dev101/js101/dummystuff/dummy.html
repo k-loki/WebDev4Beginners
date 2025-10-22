@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS101</title>
+</head>
+<body>
+
+    <script>
+        
+        var a_var = 10
+        const b_const = 20
+        let c_let = 30
+
+        // var reasssignment and redeclaration possible
+        var a_var = 100
+        console.log(a_var)
+        
+        // let reassignment possible but redeclaration not possible
+        // let c_let = 300  // syntaxerror: Identifier 'c_let' has already been declared 
+        c_let = 3000   // reassignment possible
+        console.log(c_let)
+
+        // const redclaration and reassignment not possible
+        // b_const = 200  // typererror: assignment to const variable
+
+        //  redclaration is checked by syntax analyser and reassignment is checked by semantic analyser (that's why type error!)
+
+
+
+        console.log('Icefruit karo yaar..')
+
+        if (false) {
+            console.log('I am inside if block')
+        }else {
+            console.log('I am inside else block')
+        }
+        
+        console.log(5 === "5.0");  // false
+        console.log(5 != "4.0");   // true
+
+        // alert('Hello World!')  // pop up alert box   
+    </script>
+
+
+
+    <script>
+        function somefunc() {
+            alert("Heyy Don't click Me!");
+
+        }
+
+        function RespondMouseClick() {
+            document.getElementById("textdisplay1").innerHTML += " x";
+            }
+
+
+    </script>
+    
+    <button id="textdisplay1" onclick="RespondMouseClick()">Click here</button>
+    <footer>
+        <button onclick="somefunc();">Click me!! and See the count</button>
+        <p>&copy; JS101</p>
+
+    </footer>
+    
+    <div style="display: flex; flex-direction:column-reverse; background-color: brown;">
+        <div style="display:block; height: 200px; width: 200px; background-color: blueviolet;">
+                something
+        </div>
+
+        <div style="display:block; height: 200px; width: 200px; background-color: blueviolet;">
+            Somethign else
+        </div>
+
+    </div>
+    
+</body>
+</html>

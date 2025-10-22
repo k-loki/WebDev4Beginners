@@ -1,0 +1,125 @@
+body {
+    background-color: whitesmoke;
+    color: black;
+    font-size: larger;
+    font-weight: 100;
+    font-family: monospace;
+}
+
+
+h1 {
+    /* background-color: rgb(32, 190, 59); */
+    text-align: center;
+    margin-left: 0px;
+    margin-right: 0px;
+    padding-left: 0px;
+    padding-right: 0px;
+    box-shadow: 3px;
+    font-size: 3rem;
+
+}
+
+h2 {
+    font-size: 1.5rem;
+}
+
+.main-div {
+    text-align: center;
+}
+
+
+#input-container {
+    display: flex;
+    flex-grow: row;
+    justify-content: center;
+}
+
+#task-input {
+    font-size: 1.1rem;
+    flex-grow: row;
+    padding: auto;
+    margin-right: 1%;
+}
+#task-input-btn {
+    font-size: 1.1rem;
+    padding: auto;
+}
+#task-input-btn:hover {
+    background-color: green;
+    cursor: pointer;
+}
+
+.task-text-checkbox {
+    display: flex;
+    padding-right: auto;
+    flex-grow: 1;
+    justify-content: flex-start;
+}
+
+.task-text {
+    display: block;
+    text-align: left;
+}
+
+.buttons-div {
+    display: inline;
+    padding-left: auto;
+}
+
+
+.buttons {
+    box-shadow: 2em;
+    border: 3px;
+    border-radius: 5px;
+    background-color: black;
+    color: whitesmoke;
+    cursor: pointer;
+}
+
+#completedtasks-dropdown-button{
+    background-color: rgb(7, 3, 11);
+    margin: 0px;
+    padding: 0px; 
+    border: 0px; 
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.emojis {
+    background-color: rgb(52, 0, 207);
+    display: inline-block;
+}
+
+ul {
+    text-align: center;
+    padding: 5%;
+    margin: 5%;
+}
+
+
+li{
+    list-style: None;
+    /* font-size: 1rem; */
+    margin: 1%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+
+.edit-buttons:hover {
+    background-color: blue;
+}
+
+.delete-buttons:hover{
+    background-color: red;
+}
+
+#task-edit-input {
+    font-size: 1.1rem;
+    flex-grow: row;
+    padding: auto;
+    margin-right: 1%;
+}

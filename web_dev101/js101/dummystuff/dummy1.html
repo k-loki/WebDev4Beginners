@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grid Example</title>
+  <style>
+    .container {
+      display: grid;
+      grid-template-columns: 1fr auto;
+    }
+    .left-item {
+      background-color: lightblue;
+    }
+    .right-item {
+      background-color: lightcoral;
+      margin-left: auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="left-item">Left Item</div>
+    <div class="right-item">Right Item</div>
+  </div>
+</body>
+</html>

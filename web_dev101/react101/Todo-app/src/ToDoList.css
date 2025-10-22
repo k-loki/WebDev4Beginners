@@ -1,0 +1,122 @@
+
+body {
+    margin: 0;
+    font-style: italic;
+    font-family: cursive;
+    background-color: antiquewhite;
+}
+
+h1 {
+    /* background-color: hsla(0, 96%, 72%, 0.485); */
+    padding: 5px;
+    font-size : 3em;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    margin-top: 7%;
+}
+
+
+.todo-container {
+    text-align: center;
+    /* border: black 5px solid ; */
+    padding: auto;
+    /* padding-right: 100px;
+    padding-top: 20px;
+    padding-bottom: 20px; */
+    margin: auto;
+    max-width: 60%;
+    
+}
+
+.todo-input {
+    color: rgb(0, 0, 0);
+    background-color: hsla(0, 0%, 100%, 0.485);
+    font-family: cursive;
+    font-size: 1.5em;
+    padding: 6px;
+    margin: 5px;
+    display: inline-block;
+    border: black 3px solid;
+    border-radius: 5px;
+    width: 30rem;
+}
+
+.todo-input:focus {
+    background-color: antiquewhite;
+
+}
+
+
+button {
+    color: black;
+    font-family: cursive;
+    font-size: 1rem;
+    padding: 0.5rem;
+    border: black solid 3px;
+    border-radius: 5px;
+}
+
+
+.addTask-button {
+    background-color: hsla(133, 95%, 41%, 0.688);
+    border: black 3px solid;
+    padding: 6px;
+    padding-bottom: 1px;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+.addTask-button:hover {
+    background-color: hsla(133, 96%, 50%, 0.342);
+    width: 3rem;
+    height: 2.5rem;
+    cursor: pointer;
+    transition-delay: 0.2s;
+}
+
+.delTask-button {
+    background-color: hsla(0, 96%, 72%, 0.485);
+    margin-left : auto;
+}
+.delTask-button:hover {
+    background-color: hsla(0, 96%, 72%, 0.833);
+    cursor: pointer;
+    transition-duration: 0.3s;
+}
+
+.editTask-button {
+    background-color: hsla(152, 96%, 72%, 0.485);
+    margin-left: 4px;
+}
+
+.editTask-button:hover {
+    background-color: hsla(152, 96%, 72%, 0.833);
+    cursor: pointer;
+}
+
+
+li {
+    list-style: none;
+    padding: 3px;
+    margin: 3px;
+    
+}
+
+.todo-item {
+    border: antiquewhite solid 3px;
+    border-radius: 5px;
+    box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 20px;
+}
+
+.todo-text {
+    display: flex;
+    flex-direction: left;
+    font-weight: bold;
+    margin: 8px;
+    padding: 5px;
+    font-size: 1.5rem;
+}

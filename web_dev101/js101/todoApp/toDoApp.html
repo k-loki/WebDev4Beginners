@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My ToDos..</title>
+    <link rel="icon" href="assets/Tick.png">
+    <link rel="stylesheet" href="todoApp.css">
+</head>
+<body>
+    
+    <header>
+        <h1>ToDos List</h1>
+    </header>
+    <div class="main-div">
+        <div id="input-container">
+            <input id="task-input" type="text" placeholder="Add New Task here..."> 
+            <button class="buttons" id='task-input-btn' onclick="addNewTask()">Add</button>
+        </div>
+        
+        <div id="tasks-container">
+            <h2 id="todo-title">Todos..</h2>
+            <ul id="todo-tasks-list">
+                Come on... Lets Get some Tasks Done! ✅
+            </ul>
+            <h2 id="completed-tasks-title">Completed Tasks <button id="completedtasks-dropdown-button">👇🏻</button></h2>
+            <ul id="completed-tasks-list">
+            </ul>
+        </div>
+    </div>
+
+    <script src="toDoApp.js"></script>
+
+</body>
+</html>
+
+
+<!-- 
+todos :
+0. [x] ability to delete tasks
+1. [x] strike through checked tasks
+2. [] add deadline date
+3. [x] option to edit existing task
+4. [] Don't allow duplicate tasks
+5. [x] Push down completed tasks
+6. [] Sort tasks by date or time-added.
+
+-->
